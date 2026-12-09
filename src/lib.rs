@@ -559,6 +559,12 @@ mod tests {
         ],
         grammar_id: "qsharp",
         language_ids: ["qsharp"],
+        samples: [
+            &QSharpParser::example("qsharp".to_string()).old,
+            &QSharpParser::example("qsharp".to_string()).new,
+        ],
+        exported_grammar_id: QSharpParser::grammar_id,
+        exported_language_ids: QSharpParser::language_ids,
     }
 
     const SAMPLE: &str = "namespace MyQuantum {\n\
